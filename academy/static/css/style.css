@@ -1,0 +1,110 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+/* NAVBAR */
+.navbar{
+    background: black;
+    color: gold;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a{
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+.navbar a:hover{
+    text-decoration: underline;
+    color: white;
+}
+header{
+    background: gold;
+    padding: 20px;
+    text-align: center;
+}
+nav a{
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+section{
+    padding: 40px;
+    text-align: center;
+}
+/* FOOTER */
+footer{
+    background: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+/* HERO */
+.hero{
+
+    background: url('../images/Badge.png') no-repeat center center/cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero-content{
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 10px;
+}
+.hero h2{
+    font-size: 40px;
+}
+.hero p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.btn{
+    background: white;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+/* CONTENT */
+.content{
+    padding: 60px 20px;
+    text-align: center;
+}
+/* CARDS */
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    background: white;
+    overflow: hidden;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card h3{
+    padding: 10px;
+}
+.card p{
+    padding: 0 10px 20px;
+}

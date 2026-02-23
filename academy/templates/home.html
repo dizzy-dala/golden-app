@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+    <h2>Our Programs</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="{% static 'images/training break.jpeg' %}" alt="">
+            <h3>Junior development</h3>
+            <p>Training for ages 6-12 focusing on skills and teamwork.</p>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/training.jpeg' %}" alt="">
+            <h3>Competitive squad</h3>
+            <p>Advanced tactical and physical training for league competitions</p>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/trains.jpeg' %}" alt="">
+            <h3>Elite academy</h3>
+            <p>Intensive and Professional training for aspiring talented young professional players.</p>
+        </div>
+
+    </div>
+
+{% endblock %}

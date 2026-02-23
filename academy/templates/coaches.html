@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+    <h2>Meet Our Coaches</h2>
+    <div class="card">
+        <img src="{% static 'images/chairman.jpeg' %}" alt="">
+        <h3>Chairman</h3>
+        <p>Responsible for overall strategy and leadership of the academy.</p>
+    </div>
+
+    <div class="card">
+        <img src="{% static 'images/coach.jpeg' %}" alt="">
+        <h3>Coach Alwy</h3>
+        <p>Former professional player and youth development specialist, current head coach of the academy.</p>
+    </div>
+
+{% endblock %}

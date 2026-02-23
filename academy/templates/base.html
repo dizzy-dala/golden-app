@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <title>Golden Football Academy</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    
+    <header>
+        <h1>Golden Football Academy</h1>
+        <nav>
+             <a href="/">Home</a>
+             <a href="/about/">About</a>
+             <a href="/programs/">Programs</a>
+             <a href="/coaches/">Coaches</a>
+             <a href="/contact/">Contact</a>
+             <a href="/register/">Register</a>
+        </nav>
+    </header>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div>
+                  <h2>Developing future football stars</h2>
+                  <p>At Golden stars, we train with passion, discipline, excellence and dedication.</p>
+                  <a href="/register/" class="btn">Join the Academy</a>
+        </div>
+    </section>
+    <!-- MAIN CONTENT -->
+     <Section class="content">
+        {% block content %}
+        {% endblock %}
+     </Section>
+
+    <footer>
+        <p>&copy; 2026 Golden Football Academy. All rights reserved.</p>
+    </footer>
+</body>
+</html>
